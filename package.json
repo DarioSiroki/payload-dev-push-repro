@@ -1,0 +1,12 @@
+{
+  "name": "payload-dev-push-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "repro": "node repro.mjs"
+  },
+  "dependencies": {
+    "@payloadcms/db-postgres": "3.94.2",
+    "payload": "3.94.2"
+  }
+}
